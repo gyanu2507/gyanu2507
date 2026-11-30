@@ -4,7 +4,9 @@ Independent researcher in agent evaluation and agentic systems.
 
 B.Tech, Computer Science and Engineering, National Institute of Technology Patna. Pune, India.
 
-Research focus: evaluation integrity for agent benchmarks. Outcome tests alone can certify no-op methods, cosmetic adaptation, and fixture edits. Technical report *When the delta is fake* proposes a pass-bar for task authorship and a construction that catches fake deltas under ranking AUROC (mean-shift invariance + train-site shortcut flip + frozen verifier-recomputed control). DOI: [10.5281/zenodo.23829461](https://doi.org/10.5281/zenodo.23829461).
+Research focus: evaluation integrity for agent benchmarks. Outcome tests alone can certify no-op methods, cosmetic adaptation, and fixture edits. Technical report *When the delta is fake* proposes a pass-bar for task authorship and graders that check the claimed delta, not only the outcome. The suite ships 24 red-team attacks, and none pass the current graders (v0.3.0). Three claims in the original report were wrong, and a dated erratum above the abstract says which. DOI: [10.5281/zenodo.23829461](https://doi.org/10.5281/zenodo.23829461).
+
+Now working on a field study of how agent tasks break, built from hundreds of tasks and rating jobs across six task formats.
 
 Also works on eval inside product agent loops (draft → score → revise) and reliability through tool layers (cancel, timeouts, evidence grounding).
 
@@ -12,8 +14,8 @@ Also works on eval inside product agent loops (draft → score → revise) and r
 
 ## Projects
 
-- [agent-eval-suite](https://github.com/gyanu2507/agent-eval-suite): reference tasks and the technical report on fake deltas in agent evals. One-command repro.
-- [brief-desk](https://github.com/gyanu2507/brief-desk): CopilotKit + AG-UI chat desk with MCP tools for workspace and corpus briefing.
+- [agent-eval-suite](https://github.com/gyanu2507/agent-eval-suite): reference tasks, a grader per task, 24 red-team attacks, and the technical report on fake deltas. One command reproduces everything in about 20 s.
+- [brief-desk](https://github.com/gyanu2507/brief-desk): CopilotKit + AG-UI chat desk with MCP tools for workspace and corpus briefing. Its citation checker catches 32 of 32 seeded fake citations with no false alarms on 144 real ones.
 
 ## Open source
 
@@ -25,5 +27,7 @@ Selected merged fixes:
 - go-yaml: [end tags at flow indicators in flow content](https://github.com/yaml/go-yaml/pull/435)
 - mlx-lm: [fix mlx_lm.server model-swap leak and dead generation thread](https://github.com/ml-explore/mlx-lm/pull/1837)
 - gunicorn: [stop writing a 500 on top of a response that already started](https://github.com/benoitc/gunicorn/pull/3715)
+- timesfm: [fill all-NaN series with zeros in TimesFM 2.5 interpolation](https://github.com/google-research/timesfm/pull/486)
+- markdown-it-py: [keep backslash escapes and entities in image alt text](https://github.com/executablebooks/markdown-it-py/pull/446)
 
-In review on eval harnesses: [Harbor #4003](https://github.com/harbor-framework/harbor/pull/4003), [Terminal-Bench #2480](https://github.com/harbor-framework/terminal-bench/pull/2480). [All merged PRs](https://github.com/search?q=is%3Apr+author%3Agyanu2507+is%3Amerged&type=pullrequests).
+In review: [Harbor #4003](https://github.com/harbor-framework/harbor/pull/4003) on an eval harness, plus fixes in dspy, litellm, sphinx and packaging. [All merged PRs](https://github.com/search?q=is%3Apr+author%3Agyanu2507+is%3Amerged&type=pullrequests).

@@ -1,8 +1,8 @@
 # Gyanu Mayank
 
-Generative AI Engineer at Accenture · Pune, India · B.Tech in Computer Science, NIT Patna
+Generative AI Engineer · Pune, India · B.Tech in Computer Science, NIT Patna
 
-I build Python backends for AI agents. At Accenture, I work on routing tasks between agents, preserving context across handoffs and recovering from failed tool calls. My open-source work focuses on a related question — how do we know when an agent has actually solved a task?
+I build Python backends for AI agents. I work on routing tasks between agents, preserving context across handoffs and recovering from failed tool calls. My open-source work focuses on a related question — how do we know when an agent has actually solved a task?
 
 [Portfolio](https://portfolio-gyanu.vercel.app/) · [Résumé](https://drive.google.com/file/d/1D1tAjmjygzUGmp8WOuXE2VUa7jYkHDkw/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/gyanumayank/) · [Email](mailto:gyanumayank0@gmail.com)
 

@@ -6,6 +6,12 @@ I build Python backends for AI agents. I work on routing tasks between agents, p
 
 [Portfolio](https://portfolio-gyanu.vercel.app/) · [Resume](https://drive.google.com/file/d/1D1tAjmjygzUGmp8WOuXE2VUa7jYkHDkw/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/gyanumayank/) · [Email](mailto:gyanumayank0@gmail.com)
 
+My portfolio is also a read-only [MCP server](https://portfolio-gyanu.vercel.app/#agents), so your agent can look up my projects and open-source work directly:
+
+```bash
+npx add-mcp https://portfolio-gyanu.vercel.app/api/mcp --name gyanu
+```
+
 ## Selected work
 
 **[Agent Evaluation Suite](https://github.com/gyanu2507/agent-eval-suite)** · [Technical report and corrections](https://github.com/gyanu2507/agent-eval-suite/blob/main/docs/tech-report.md) · [DOI](https://doi.org/10.5281/zenodo.23829461)

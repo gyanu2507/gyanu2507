@@ -2,9 +2,9 @@
 
 Generative AI Engineer · Pune, India · B.Tech in Computer Science, NIT Patna
 
-I build Python backends for AI agents. I work on routing tasks between agents, preserving context across handoffs and recovering from failed tool calls. My open-source work focuses on a related question — how do we know when an agent has actually solved a task?
+I build Python backends for AI agents. I work on routing tasks between agents, preserving context across handoffs and recovering from failed tool calls. My open-source work focuses on a related question: how do we know when an agent has actually solved a task?
 
-[Portfolio](https://portfolio-gyanu.vercel.app/) · [Résumé](https://drive.google.com/file/d/1D1tAjmjygzUGmp8WOuXE2VUa7jYkHDkw/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/gyanumayank/) · [Email](mailto:gyanumayank0@gmail.com)
+[Portfolio](https://portfolio-gyanu.vercel.app/) · [Resume](https://drive.google.com/file/d/1D1tAjmjygzUGmp8WOuXE2VUa7jYkHDkw/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/gyanumayank/) · [Email](mailto:gyanumayank0@gmail.com)
 
 ## Selected work
 
@@ -18,14 +18,14 @@ I built a research assistant that turns GitHub activity and release notes into c
 
 **[Agent Grading Channels](https://github.com/gyanu2507/agent-grading-channels)** · In progress
 
-I’m studying how coding agents learn what a grader rewards. The study covers 579 recorded defects across six task-building workflows. The [codebook](https://github.com/gyanu2507/agent-grading-channels/blob/main/coding/codebook.md) defines the six channels I’m testing.
+I'm studying how coding agents learn what a grader rewards. The study covers 579 recorded defects across six task-building workflows. The [codebook](https://github.com/gyanu2507/agent-grading-channels/blob/main/coding/codebook.md) defines the six channels I'm testing.
 
 ## Selected open-source contributions
 
 | Project | Merged change |
 | --- | --- |
 | [MLX-LM](https://github.com/ml-explore/mlx-lm/pull/1837) | Fixed a memory leak during model swaps and a failure that left the server reporting healthy after its generation thread died. |
-| [Celery](https://github.com/celery/celery/pull/10752) | Preserved a task’s successful result when the worker crashed after saving it. |
+| [Celery](https://github.com/celery/celery/pull/10752) | Preserved a task's successful result when the worker crashed after saving it. |
 | [AG-UI](https://github.com/ag-ui-protocol/ag-ui/pull/2715) | Restored the missing tool-call events when a suspended tool resumed. |
 | [asyncpg](https://github.com/MagicStack/asyncpg/pull/1361) | Kept connection shutdown within its timeout while a cancellation was pending. |
 

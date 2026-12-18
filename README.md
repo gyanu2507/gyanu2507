@@ -14,7 +14,7 @@ npx add-mcp https://portfolio-gyanu.vercel.app/api/mcp --name gyanu
 
 ## Selected work
 
-**[Agent Evaluation Suite](https://github.com/gyanu2507/agent-eval-suite)** · [Technical report and corrections](https://github.com/gyanu2507/agent-eval-suite/blob/main/docs/tech-report.md) · [DOI](https://doi.org/10.5281/zenodo.23829461)
+**[Agent Evaluation Suite](https://github.com/gyanu2507/agent-eval-suite)** · [Paper](https://github.com/gyanu2507/agent-eval-suite/blob/main/docs/paper/main.pdf) · [DOI](https://doi.org/10.5281/zenodo.23829461)
 
 One of my benchmark tasks gave a passing grade to a model that assigned every example the same score. I tested four tasks against 24 deliberately flawed submissions. The original graders accepted 15. The revised graders rejected all 24 and still accepted all four valid alternatives. [Reproduce the tests](https://github.com/gyanu2507/agent-eval-suite#quick-start).
 

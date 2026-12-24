@@ -22,6 +22,10 @@ One of my benchmark tasks gave a passing grade to a model that assigned every ex
 
 I built a research assistant that turns GitHub activity and release notes into cited engineering briefs using Python and the Model Context Protocol (MCP). Across 48 synthetic drafts, I improved detection of fabricated citations from 10 of 32 to 32 of 32, with no false positives among 144 valid citations.
 
+**[RL Loophole](https://github.com/gyanu2507/rl-loophole)** · [Report](https://github.com/gyanu2507/rl-loophole/blob/main/report.md)
+
+When does training teach an agent to use a loophole in its grader? Over 30 GRPO runs, I started from a 0.5B model that already cheated now and then, kept the loophole fixed, and varied how long and how risky the honest path was. The risk set how fast the model turned to cheating, and length alone did not. My main prediction, that a longer path would end with far more cheating, was wrong.
+
 **[Agent Grading Channels](https://github.com/gyanu2507/agent-grading-channels)** · In progress
 
 I'm studying how coding agents learn what a grader rewards. The study covers 579 recorded defects across six task-building workflows. The [codebook](https://github.com/gyanu2507/agent-grading-channels/blob/main/coding/codebook.md) defines the six channels I'm testing.

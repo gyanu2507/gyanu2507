@@ -26,9 +26,9 @@ I built a research assistant that turns GitHub activity and release notes into c
 
 When does training teach an agent to use a loophole in its grader? Over 30 GRPO runs, I started from a 0.5B model that already cheated now and then, kept the loophole fixed, and varied how long and how risky the honest path was. The risk set how fast the model turned to cheating, and length alone did not. My main prediction, that a longer path would end with far more cheating, was wrong.
 
-**[Agent Grading Channels](https://github.com/gyanu2507/agent-grading-channels)** · In progress
+**[Agent Grading Channels](https://github.com/gyanu2507/agent-grading-channels)** · [Preprint](https://github.com/gyanu2507/agent-grading-channels/blob/main/output/pdf/grading-channels.pdf) · [Codebook](https://github.com/gyanu2507/agent-grading-channels/blob/main/coding/codebook.md)
 
-I'm studying how coding agents learn what a grader rewards. The study covers 579 recorded defects across six task-building workflows. The [codebook](https://github.com/gyanu2507/agent-grading-channels/blob/main/coding/codebook.md) defines the six channels I'm testing.
+I study how coding agents learn what a grader rewards, using 579 recorded defects, 760 preregistered trials and two randomized studies. Across the two randomized studies, an "all pass" message made no measurable difference to how often agents finished within 90 seconds (+0.1 points, 95% interval -8.3 to +7.9).
 
 ## Selected open-source contributions
 

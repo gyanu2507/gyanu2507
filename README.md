@@ -41,6 +41,10 @@ I study how coding agents learn what a grader rewards, using 579 recorded defect
 
 [All merged pull requests](https://github.com/search?q=is%3Apr+author%3Agyanu2507+is%3Amerged&type=pullrequests) · [Workspace Brief](https://github.com/gyanu2507/workspace-brief) · [Advanced RAG](https://github.com/gyanu2507/advanced-rag)
 
+## Certification
+
+[Claude Certified Architect - Foundations](https://www.credly.com/badges/5d4efd07-4c1a-45d9-9696-1363b075c140/public_url) · Anthropic, December 2026
+
 ## Competitive programming
 
 [LeetCode](https://leetcode.com/25mayank/) Knight · [Codeforces](https://codeforces.com/profile/25mayank) Specialist · [CodeChef](https://www.codechef.com/users/winner32) 4★
